@@ -7,7 +7,7 @@ written after it. Python, FastAPI, PostgreSQL, pytest.
 python3 -m venv .venv && . .venv/bin/activate
 pip install -e ".[dev]"
 docker compose up -d db
-export DATABASE_URL=postgresql+psycopg://incidentdesk:incidentdesk@localhost:5432/incidentdesk
+export DATABASE_URL=postgresql+psycopg://incidentdesk:incidentdesk@localhost:5433/incidentdesk
 incidentdesk seed && incidentdesk serve     # http://127.0.0.1:8000/docs
 pytest
 ```

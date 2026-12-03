@@ -13,7 +13,7 @@ skipped otherwise:
 
 ```bash
 docker compose up -d db
-export DATABASE_URL=postgresql+psycopg://incidentdesk:incidentdesk@localhost:5432/incidentdesk
+export DATABASE_URL=postgresql+psycopg://incidentdesk:incidentdesk@localhost:5433/incidentdesk
 pytest
 ```
 
